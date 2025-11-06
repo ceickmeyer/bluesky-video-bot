@@ -1,0 +1,36 @@
+# Bluesky credentials - NEVER commit these!
+.bluesky_config.json
+
+# Video output directory (too large for git)
+video_output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+output.txt
+
+# Temporary files
+*.tmp
+*.bak
